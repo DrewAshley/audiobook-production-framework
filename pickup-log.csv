@@ -1,0 +1,2 @@
+chapter_id,timecode,issue,expected_text,severity,assigned_to,status,verified_by
+CH01,00:01:23.450,Example pronunciation,Example term,major,narrator,open,

@@ -1,0 +1,11 @@
+# Chapter acceptance checklist
+- [ ] Manuscript and rights version locked
+- [ ] Narration authorization and outlet eligibility documented
+- [ ] Source archived; no destructive processing
+- [ ] Chapter complete, proofed against manuscript; pickups verified
+- [ ] No audible clipping, distracting noise, artifacts or edits
+- [ ] Chapter pacing, room tone and levels consistent with approved pilot
+- [ ] Encoding and objective metrics verified against signed specification
+- [ ] Start/end spacing, chapter order and titles checked
+- [ ] Playback spot-checked after encoding; report and master version recorded
+- [ ] Rights-holder delivery approval recorded
